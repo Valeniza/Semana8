@@ -1,0 +1,9 @@
+Qué información muestra cada comando 
+
+uname -a muestra información del sistema operativo
+whoami muestra el nombre del usuario.
+"codespace" es el nombre por defecto de GitHuub.
+
+Por qué es útil conocer información del sistema cuando se administra un servidor.
+Conocer información del sistema operativo nos ayuda a saber con que trabajamos para tener mayor 
+seguridad, identificar errores y solucionarlos.

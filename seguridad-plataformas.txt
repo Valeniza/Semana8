@@ -1,0 +1,7 @@
+Escribe 5 prácticas de seguridad que deberían aplicarse en una plataforma digital
+comunitaria:
+- No escribir la misma contraseña en las cuentas 
+- Verificar la seguridad de los dispositivos antes de usarlos
+- Gestionar el acceso de cuentas 
+- Cerrar las sesiones del navegador si se ha trabajado en un ordenador de uso público
+- Verificar las url de los sitios web para confirmar que sean seguros 

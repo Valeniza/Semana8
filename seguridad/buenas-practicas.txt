@@ -1,0 +1,5 @@
+3 Prácticas básicas de seguridad digital:
+
+- Controlar el acceso de varios dispositivos
+- Crear contraseñas seguras con al menos 10 caracteres y que no contenga datos personales
+- Sincronización de la información
